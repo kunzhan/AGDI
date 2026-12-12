@@ -130,9 +130,9 @@ In addition, we also release the downstream fine-tuned models of Qwen2-VL at [he
 
 ### Installation
 1.  **Environment**：
-You can install the required Python environment following the setup procedure provided in the [QwenVL](https://github.com/QwenLM/Qwen3-VL) project. Then you need prepare the corresponding base model weights. 
+You can install the required Python environment following the setup procedure provided in the [InternVL](https://github.com/OpenGVLab/InternVL) project. Then you need prepare the corresponding base model weights. 
 
-2. **Base Model**: You can download the base model [Qwen2-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct).
+2. **Base Model**: You can download the base model [InternVL3_5-2B-HF](https://huggingface.co/OpenGVLab/InternVL3_5-2B-HF).
 
 3. **Dataset**:
 As described in the paper, our clean images are randomly sampled from the validation set of ImageNet-1K. We provide the corresponding code at [here](Dataset/random_choose.py). In addition, the example dataset used for trigger training is available at [here](Dataset/special_merge1000.json).
